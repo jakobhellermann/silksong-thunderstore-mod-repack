@@ -1,0 +1,29 @@
+[config]
+schemaVersion = "0.0.1"
+
+[package]
+namespace = "jakobhellermann"
+name = "BepinExScriptEngine"
+versionNumber = "0.1.0"
+description = "Hot reloading for mods installed in `BepinEx/scripts/` folder"
+websiteUrl = "https://github.com/BepInEx/BepInEx.Debug/"
+containsNsfwContent = false
+
+[package.dependencies]
+BepInEx-BepInExPack_Silksong = "5.4.2304"
+
+[build]
+icon = "./icon.png"
+readme = "./README.md"
+outdir = "../out"
+
+[[build.copy]]
+source = "./build/mod/BepInEx/plugins"
+target = ""
+
+[publish]
+repository = "https://thunderstore.io"
+communities = ["hollow-knight-silksong"]
+
+[publish.categories]
+hollow-knight-silksong = ["tools"]

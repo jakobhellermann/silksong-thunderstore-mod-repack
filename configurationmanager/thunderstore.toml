@@ -1,0 +1,29 @@
+[config]
+schemaVersion = "0.0.1"
+
+[package]
+namespace = "jakobhellermann"
+name = "BepInExConfigurationManager"
+versionNumber = "18.4.1"
+description = "In-Game Plugin configuration manager for BepInEx"
+websiteUrl = "https://github.com/BepInEx/BepInEx.ConfigurationManager"
+containsNsfwContent = false
+
+[package.dependencies]
+BepInEx-BepInExPack_Silksong = "5.4.2304"
+
+[build]
+icon = "./icon.png"
+readme = "./README.md"
+outdir = "../out"
+
+[[build.copy]]
+source = "./build/mod/BepInEx/plugins"
+target = ""
+
+[publish]
+repository = "https://thunderstore.io"
+communities = ["hollow-knight-silksong"]
+
+[publish.categories]
+hollow-knight-silksong = ["tools"]
